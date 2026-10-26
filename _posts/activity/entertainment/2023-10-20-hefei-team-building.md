@@ -13,7 +13,6 @@ is_show: true
 
 ![10](https://github.com/ustc-ivclab/ustc-ivclab.github.io/assets/116997215/58216c2c-cd87-4f55-a628-22674c9811a3)
 ![9](https://github.com/ustc-ivclab/ustc-ivclab.github.io/assets/116997215/d252760a-a33e-4ae5-8852-1a070c9fac41)
-![8](https://github.com/ustc-ivclab/ustc-ivclab.github.io/assets/116997215/33d0d34a-3c1c-4b1b-930d-4e2ab1ccb335)
 ![7](https://github.com/ustc-ivclab/ustc-ivclab.github.io/assets/116997215/05f4a417-b941-42f8-863e-081e9f735b6e))
 ![11](https://github.com/ustc-ivclab/ustc-ivclab.github.io/assets/116997215/fd0dc021-0f73-471c-8d99-3d474883333a)
 ![12](https://github.com/ustc-ivclab/ustc-ivclab.github.io/assets/116997215/2fd2b0ff-cf59-4c70-9049-d9eaad077c78)
